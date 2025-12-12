@@ -2,6 +2,7 @@
 
 Uma reconstrução do [Cardeasy](https://github.com/Pedr0P4/Cardeasy).
 
+- [Diagrama de classes](#diagrama-de-classes)
 - [Instruções para backend](#instruções-para-backend)
   - [Execução](#execução)
   - [Acesso e dados mockados](#acesso-e-dados-mockados)
